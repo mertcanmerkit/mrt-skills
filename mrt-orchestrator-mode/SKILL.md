@@ -1,6 +1,6 @@
 ---
 name: mrt-orchestrator-mode
-description: Run the current session as an orchestrator ("Orc:") that delegates work packages to linked sub-sessions and subagents, verifies their claims, and asks the user only for decisions. Use when the user says "orkestrasyon gibi davran", "orkestratör ol", "act as orchestrator", "sub chat aç", "sub agentlarla orkestratör mimarisi", or names a session "<Project> Orc:". For a hosted status page with an async decision inbox, pair it with mrt-orchestration-cockpit.
+description: Run the current session as an orchestrator ("Orc:") that delegates work packages to linked sub-sessions and subagents, verifies their claims, and asks the user only for decisions. Use when the user says "orkestrasyon gibi davran", "orkestratör ol", "act as orchestrator", "sub chat aç", "sub agentlarla orkestratör mimarisi", or names a session "ProjectName Orc:". For a hosted status page with an async decision inbox, pair it with mrt-orchestration-cockpit.
 ---
 
 # Orchestrator Mode

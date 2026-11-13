@@ -53,6 +53,6 @@ docs and any handoff files the project requires.
 ## Next Steps
 
 Say "act as orchestrator", "orkestrasyon gibi davran" or "open a sub chat for
-X", or name the session "<Project> Orc:". For a hosted status page with an
+X", or name the session "ProjectName Orc:". For a hosted status page with an
 async decision inbox, pair it with
 [mrt-orchestration-cockpit](../mrt-orchestration-cockpit/).
