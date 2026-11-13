@@ -29,6 +29,7 @@ For making AI-assisted work survive longer than one chat session.
 
 ### Orchestration
 
+- **[mrt-orchestrator-mode](mrt-orchestrator-mode/)** — Run the current session as an orchestrator ("Orc:"): split work into packages, route each to here / a subagent / a linked sub-session with a standalone brief, verify every "done" claim against the evidence of the commit that will ship, keep deploy/push/merge behind the human's yes, and ask the human only for decisions.
 - **[mrt-orchestration-cockpit](mrt-orchestration-cockpit/)** — Run one orchestrator session over several parallel sub-sessions with a live cockpit page: package status, handoff cards that separate claims from verified evidence, staleness signals, and an async decision inbox whose answers the orchestrator turns into numbered decisions in the repo. *(Draft.)*
 
 ### Documentation
