@@ -50,6 +50,7 @@ For making AI-assisted work survive longer than one chat session.
 ### Verification & proof
 
 - **[mrt-research-proven](mrt-research-proven/)** — Fact-check advice or claims (often the AI's own) with three parallel adversarial research agents: open every source, hunt counter-evidence, give per-claim verdicts, then a corrected plan with reversals stated outright.
+- **[mrt-academic-sources](mrt-academic-sources/)** — Opt-in strict source policy that stacks on a research skill: academic research and official data first, high-reputation news only after a logged research gap, never magazines, blogs, forums or other unbacked pages; gaps reported as NOT FOUND.
 - **[mrt-feature-proof-auditor](mrt-feature-proof-auditor/)** — Prove requested features actually work with real browser screenshots and a Done/Missing/Uncertain/Blocked audit matrix.
 - **[mrt-trello-proof-card-closer](mrt-trello-proof-card-closer/)** — Attach audit proof to matching Trello cards, tick them complete, and move them to the done list.
 
